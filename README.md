@@ -37,7 +37,7 @@ FactoryLinkは、工場・研究所・営業部・情報システム部など、
 - `docs/`：コンセプト・業務・設計資料
 - `sfdx-project.json`：Salesforceプロジェクト設定
 
-サンプルCSVは`01_departments.csv`から`08_defects.csv`までの連番とし、参照先となるマスタデータから順番に取り込める構成にします。CSVを手動で登録する場合はSalesforceのデータインポート機能を利用し、CLIで再現可能にする場合は`scripts/data/`へ取込補助スクリプトを配置します。
+サンプルCSVは`01_departments.csv`から`07_quality_inspections.csv`までの連番とし、参照先となるマスタデータから順番に取り込める構成にします。MVPではData Loaderを使って取り込み、不良品データは不合格の品質検査からFlowで生成します。CLIで再現可能にする段階では`scripts/data/`へ取込・Upsert補助スクリプトを配置します。
 
 
 ## 注意
